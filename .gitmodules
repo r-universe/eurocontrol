@@ -2,9 +2,9 @@
 	path = .registry
 	url = https://github.com/eurocontrol/eurocontrol.r-universe.dev
 	branch = HEAD
+[submodule "airac"]
+	path = airac
+	url = https://github.com/eurocontrol/airac
 [submodule "eurocontrol"]
 	path = eurocontrol
 	url = https://github.com/eurocontrol/eurocontrol
-[submodule "pruatlas"]
-	path = pruatlas
-	url = https://github.com/euctrl-pru/pruatlas
